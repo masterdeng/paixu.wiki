@@ -1,7 +1,8 @@
 
 void merage( int a[], int p, int q, int r)
 {
-	printf(" p = %d  q = %d r = %d \n", p, q ,r);
+	
+        printf(" p = %d  q = %d r = %d \n", p, q ,r);
 	vector<int>  temp;
 	int i = p, j = q;
 	while ( i <= q && j < r)
